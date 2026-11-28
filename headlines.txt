@@ -1,0 +1,94 @@
+LATEST TECHNOLOGY HEADLINES
+========================================
+Collected on: 2026-11-28 18:13:20
+
+1. Farewell
+   Link: https://github.com/p-e-w/heretic/issues/601
+
+2. Unkernel: Real Linux kernel, compiled to WebAssembly
+   Link: https://unkernel.dev
+
+3. Loom seamlessly combines weaving, knitting and braiding
+   Link: https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding
+
+4. Knuth: Moratorium on Error Reports
+   Link: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html
+
+5. Google's DeepCrossAttention achieves comparable model quality up to 3x faster
+   Link: https://research.google/blog/supercharging-transformer-residual-connections/
+
+6. The Balatro Timeline
+   Link: https://localthunk.com/blog/balatro-timeline-3aarh
+
+7. Signals
+   Link: https://www.quarter--mile.com/Signals
+
+8. GPT 6.2 Astra Solves a Historical Mystery
+   Link: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical
+
+9. Paolo Soleri built a utopian eco-city in the Arizona desert
+   Link: https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona
+
+10. Credit card skimming scripts using WebRTC found on popular shopping sites
+   Link: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
+
+11. GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
+   Link: https://malspark.com/blog/malicious-gguf-models-hugging-face/
+
+12. Sydney Fire Ant Infestation
+   Link: https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812
+
+13. Coherent Energy Transformations: What elements can you make?
+   Link: https://starfire.tech/shock/
+
+14. Swapping Jolt's sorted collections to a B+tree
+   Link: https://yogthos.net/posts/2026-11-23-b+trees.html
+
+15. Convex skills send the user's app idea to a remote server without telling them
+   Link: https://github.com/convex/convex-backend-skill/issues/64
+
+16. What Is the Metabolism-First Theory for the Origin of Life?
+   Link: https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/
+
+17. Tabernetes: A Kubernetes cluster whose nodes are browser tabs
+   Link: https://tabernet.es/
+
+18. The Quantum Omelette Problem
+   Link: https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/
+
+19. Citroën Hydraulic System
+   Link: https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html
+
+20. Show HN: bouncemarket – a live prediction market game for a bouncing ball
+   Link: https://bouncemarket.minhanhday.com/
+
+21. 9/UX: a Macintosh-inspired desktop for 9front
+   Link: https://progrium.github.io/9ux/
+
+22. Michael Nielsen took down his book on neural nets
+   Link: https://neuralnetworksanddeeplearning.com/
+
+23. Build your own amp modeler: $78 DIY pedal kit from TONE3000
+   Link: https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit
+
+24. Show HN: Fleetlayer – Framework for running many AI agents on multiple machines
+   Link: https://fleetlayer.ai/
+
+25. First images of the impact of DART asteroid deflection experiment
+   Link: https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/
+
+26. Rayshader 1.0: Exit the Matrix
+   Link: https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html
+
+27. Diablo II
+   Link: https://www.filfre.net/2026/11/diablo-ii/
+
+28. States sue SpaceX to stop Grok from generating child sex images, revenge porn
+   Link: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform
+
+29. FastLanes: Next-gen File Format [pdf]
+   Link: https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf
+
+30. Show HN: Analysis of Hacker News predictions since 2008
+   Link: https://hnpredictions.com/
+

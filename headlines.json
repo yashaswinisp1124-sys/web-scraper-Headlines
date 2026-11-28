@@ -1,0 +1,152 @@
+[
+    {
+        "id": 1,
+        "headline": "Farewell",
+        "link": "https://github.com/p-e-w/heretic/issues/601"
+    },
+    {
+        "id": 2,
+        "headline": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+        "link": "https://unkernel.dev"
+    },
+    {
+        "id": 3,
+        "headline": "Loom seamlessly combines weaving, knitting and braiding",
+        "link": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding"
+    },
+    {
+        "id": 4,
+        "headline": "Knuth: Moratorium on Error Reports",
+        "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
+    },
+    {
+        "id": 5,
+        "headline": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+        "link": "https://research.google/blog/supercharging-transformer-residual-connections/"
+    },
+    {
+        "id": 6,
+        "headline": "The Balatro Timeline",
+        "link": "https://localthunk.com/blog/balatro-timeline-3aarh"
+    },
+    {
+        "id": 7,
+        "headline": "Signals",
+        "link": "https://www.quarter--mile.com/Signals"
+    },
+    {
+        "id": 8,
+        "headline": "GPT 6.2 Astra Solves a Historical Mystery",
+        "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+    },
+    {
+        "id": 9,
+        "headline": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+        "link": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona"
+    },
+    {
+        "id": 10,
+        "headline": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+        "link": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+    },
+    {
+        "id": 11,
+        "headline": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+        "id": 12,
+        "headline": "Sydney Fire Ant Infestation",
+        "link": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812"
+    },
+    {
+        "id": 13,
+        "headline": "Coherent Energy Transformations: What elements can you make?",
+        "link": "https://starfire.tech/shock/"
+    },
+    {
+        "id": 14,
+        "headline": "Swapping Jolt's sorted collections to a B+tree",
+        "link": "https://yogthos.net/posts/2026-11-23-b+trees.html"
+    },
+    {
+        "id": 15,
+        "headline": "Convex skills send the user's app idea to a remote server without telling them",
+        "link": "https://github.com/convex/convex-backend-skill/issues/64"
+    },
+    {
+        "id": 16,
+        "headline": "What Is the Metabolism-First Theory for the Origin of Life?",
+        "link": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/"
+    },
+    {
+        "id": 17,
+        "headline": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+        "link": "https://tabernet.es/"
+    },
+    {
+        "id": 18,
+        "headline": "The Quantum Omelette Problem",
+        "link": "https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/"
+    },
+    {
+        "id": 19,
+        "headline": "Citroën Hydraulic System",
+        "link": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html"
+    },
+    {
+        "id": 20,
+        "headline": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+        "link": "https://bouncemarket.minhanhday.com/"
+    },
+    {
+        "id": 21,
+        "headline": "9/UX: a Macintosh-inspired desktop for 9front",
+        "link": "https://progrium.github.io/9ux/"
+    },
+    {
+        "id": 22,
+        "headline": "Michael Nielsen took down his book on neural nets",
+        "link": "https://neuralnetworksanddeeplearning.com/"
+    },
+    {
+        "id": 23,
+        "headline": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
+        "link": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit"
+    },
+    {
+        "id": 24,
+        "headline": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "link": "https://fleetlayer.ai/"
+    },
+    {
+        "id": 25,
+        "headline": "First images of the impact of DART asteroid deflection experiment",
+        "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/"
+    },
+    {
+        "id": 26,
+        "headline": "Rayshader 1.0: Exit the Matrix",
+        "link": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html"
+    },
+    {
+        "id": 27,
+        "headline": "Diablo II",
+        "link": "https://www.filfre.net/2026/11/diablo-ii/"
+    },
+    {
+        "id": 28,
+        "headline": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+        "link": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
+    },
+    {
+        "id": 29,
+        "headline": "FastLanes: Next-gen File Format [pdf]",
+        "link": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf"
+    },
+    {
+        "id": 30,
+        "headline": "Show HN: Analysis of Hacker News predictions since 2008",
+        "link": "https://hnpredictions.com/"
+    }
+]
